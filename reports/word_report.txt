@@ -1,0 +1,415 @@
+{
+  "jobId": "2f2d3406f74fb30511c8d98382ffe232",
+  "jobStatus": "SUCCESS",
+  "report": {
+    "analysis_subject": {
+      "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "sha1": "cf7a3e6036a234c5099a3cb1a532a2852d76b94c",
+      "sha256": "a2d27fd7cc70584c3cdcbae54e814b881c2b152c947c5cfe30648041f6705857"
+    },
+    "analysis_summary": [
+      {
+        "description": "Document contains all common metadata fields",
+        "name": "edr_complete_meta_data_content",
+        "severity": 1
+      },
+      {
+        "description": "Document saved in the '2007 Office Open XML' format",
+        "name": "edr_document_file_format_zip",
+        "severity": 1
+      }
+    ],
+    "analysis_type": "static",
+    "archive_analysis": {},
+    "container_analysis": {},
+    "detection": {
+      "permalink": "",
+      "positives": 0,
+      "sophos": "",
+      "sophos_ml": "",
+      "total": 0
+    },
+    "document_analysis": {
+      "meta_data": {}
+    },
+    "feature_analysis": {
+      "ioc_details": {}
+    },
+    "linked_with_dynamic_analysis": false,
+    "ml_aggregate_results": {
+      "overall_score": 10
+    },
+    "ml_file": {
+      "analyses": {
+        "black_box": {
+          "benign": {
+            "raw": 0.008809149265289307,
+            "score": 10
+          },
+          "model_name": "dsml_model_office",
+          "model_version": "20250101"
+        },
+        "feature_intersections": [
+          {
+            "benign": 9984880,
+            "benign_fraction": 0.998488004512493,
+            "category": "severity=2",
+            "description": "Feature NOT Observed: Spreadsheet contains Excel Formula macros",
+            "indicator": "Feature NOT Observed: Spreadsheet contains Excel Formula macros --> severity=2",
+            "malware": 5992907,
+            "malware_fraction": 0.5992907885162796,
+            "probability": 0.37507744572091567,
+            "scale_factor": 10000000
+          },
+          {
+            "benign": 5941975,
+            "benign_fraction": 0.5941975960590687,
+            "category": "severity=1",
+            "description": "Feature NOT Observed: Document has a large number of pages",
+            "indicator": "Feature NOT Observed: Document has a large number of pages --> severity=1",
+            "malware": 3041863,
+            "malware_fraction": 0.3041863079432349,
+            "probability": 0.3385927848752452,
+            "scale_factor": 10000000
+          },
+          {
+            "benign": 3618400,
+            "benign_fraction": 0.36184006109544004,
+            "category": "severity=2",
+            "description": "Feature NOT Observed: Document contains disproportionate ratio of text to hyperlinks",
+            "indicator": "Feature NOT Observed: Document contains disproportionate ratio of text to hyperlinks --> severity=2",
+            "malware": 1561682,
+            "malware_fraction": 0.1561682269472164,
+            "probability": 0.3014782399279998,
+            "scale_factor": 10000000
+          }
+        ],
+        "feature_maliciousness": {
+          "Document contains all common metadata fields --> severity=1": {
+            "benign": 4865768,
+            "benign_fraction": 0.48657686860879096,
+            "category": "severity=1",
+            "description": "Document contains all common metadata fields",
+            "indicator": "Document contains all common metadata fields --> severity=1",
+            "malware": 2396271,
+            "malware_fraction": 0.23962711276619242,
+            "probability": 0.32997218262627276,
+            "scale_factor": 10000000
+          }
+        },
+        "genetic_analysis": {
+          "neighbor_info": {
+            "177bb73e2abab8d42805ae489f48d4b632cd8eeccfff2d2eb1516dbaca650569": {
+              "filepath": "177bb73e2abab8d42805ae489f48d4b632cd8eeccfff2d2eb1516dbaca650569",
+              "is_malware": false,
+              "match_percentage": 0.75,
+              "score": 117.60000000000001
+            },
+            "2036d9d1bac5894087c70c05f432b010e11f7fc172387ff6cbc73fc5e624e647": {
+              "filepath": "2036d9d1bac5894087c70c05f432b010e11f7fc172387ff6cbc73fc5e624e647",
+              "is_malware": false,
+              "match_percentage": 0.75,
+              "score": 117.60000000000001
+            },
+            "27b2745baf313342eb52b7985068cdd01504017ef2028e92e34274a0d51c0bfb": {
+              "filepath": "27b2745baf313342eb52b7985068cdd01504017ef2028e92e34274a0d51c0bfb",
+              "is_malware": false,
+              "match_percentage": 0.75,
+              "score": 117.60000000000001
+            },
+            "2f052f82506923b519cd9b3f06e0a3583ad700ca1f74552482cf5ef72637a71e": {
+              "filepath": "2f052f82506923b519cd9b3f06e0a3583ad700ca1f74552482cf5ef72637a71e",
+              "is_malware": false,
+              "match_percentage": 0.75,
+              "score": 117.60000000000001
+            },
+            "32edc97a81673ba746080a5206cd74a02b90e1d183fe70f9207c35de5cd39034": {
+              "filepath": "32edc97a81673ba746080a5206cd74a02b90e1d183fe70f9207c35de5cd39034",
+              "is_malware": false,
+              "match_percentage": 0.75,
+              "score": 117.60000000000001
+            },
+            "42aef5e70fcdd4790be3ee86303676e2fbd8a9a55e47e0f842864594a0babc51": {
+              "filepath": "42aef5e70fcdd4790be3ee86303676e2fbd8a9a55e47e0f842864594a0babc51",
+              "is_malware": false,
+              "match_percentage": 0.78125,
+              "score": 122.50000000000001
+            }
+          },
+          "neighbor_matrix": {
+            "177bb73e2abab8d42805ae489f48d4b632cd8eeccfff2d2eb1516dbaca650569": {
+              "0_10342": true,
+              "10_6333": true,
+              "11_6738": true,
+              "12_9284": true,
+              "13_15589": true,
+              "14_14417": true,
+              "15_3317": false,
+              "16_8182": false,
+              "17_6817": true,
+              "18_5316": true,
+              "19_6397": true,
+              "1_5020": true,
+              "20_5981": false,
+              "21_5478": true,
+              "22_15175": true,
+              "23_6672": true,
+              "24_10684": true,
+              "25_3277": false,
+              "26_5659": true,
+              "27_10729": true,
+              "28_5772": true,
+              "29_5112": true,
+              "2_8964": false,
+              "30_8632": true,
+              "31_6505": true,
+              "3_6312": false,
+              "4_4770": false,
+              "5_15289": true,
+              "6_11713": true,
+              "7_14472": true,
+              "8_15644": true,
+              "9_11302": false
+            },
+            "2036d9d1bac5894087c70c05f432b010e11f7fc172387ff6cbc73fc5e624e647": {
+              "0_10342": true,
+              "10_6333": true,
+              "11_6738": true,
+              "12_9284": true,
+              "13_15589": true,
+              "14_14417": true,
+              "15_3317": false,
+              "16_8182": false,
+              "17_6817": true,
+              "18_5316": true,
+              "19_6397": true,
+              "1_5020": true,
+              "20_5981": false,
+              "21_5478": false,
+              "22_15175": true,
+              "23_6672": true,
+              "24_10684": true,
+              "25_3277": false,
+              "26_5659": true,
+              "27_10729": true,
+              "28_5772": false,
+              "29_5112": true,
+              "2_8964": false,
+              "30_8632": true,
+              "31_6505": true,
+              "3_6312": false,
+              "4_4770": true,
+              "5_15289": true,
+              "6_11713": true,
+              "7_14472": true,
+              "8_15644": true,
+              "9_11302": true
+            },
+            "27b2745baf313342eb52b7985068cdd01504017ef2028e92e34274a0d51c0bfb": {
+              "0_10342": true,
+              "10_6333": true,
+              "11_6738": false,
+              "12_9284": true,
+              "13_15589": true,
+              "14_14417": true,
+              "15_3317": true,
+              "16_8182": false,
+              "17_6817": true,
+              "18_5316": true,
+              "19_6397": true,
+              "1_5020": false,
+              "20_5981": false,
+              "21_5478": true,
+              "22_15175": false,
+              "23_6672": true,
+              "24_10684": false,
+              "25_3277": false,
+              "26_5659": true,
+              "27_10729": true,
+              "28_5772": true,
+              "29_5112": true,
+              "2_8964": true,
+              "30_8632": true,
+              "31_6505": true,
+              "3_6312": false,
+              "4_4770": true,
+              "5_15289": true,
+              "6_11713": true,
+              "7_14472": true,
+              "8_15644": true,
+              "9_11302": true
+            },
+            "2f052f82506923b519cd9b3f06e0a3583ad700ca1f74552482cf5ef72637a71e": {
+              "0_10342": false,
+              "10_6333": true,
+              "11_6738": true,
+              "12_9284": true,
+              "13_15589": true,
+              "14_14417": true,
+              "15_3317": false,
+              "16_8182": false,
+              "17_6817": true,
+              "18_5316": true,
+              "19_6397": true,
+              "1_5020": true,
+              "20_5981": false,
+              "21_5478": true,
+              "22_15175": true,
+              "23_6672": true,
+              "24_10684": true,
+              "25_3277": false,
+              "26_5659": true,
+              "27_10729": true,
+              "28_5772": true,
+              "29_5112": true,
+              "2_8964": false,
+              "30_8632": true,
+              "31_6505": false,
+              "3_6312": false,
+              "4_4770": true,
+              "5_15289": true,
+              "6_11713": true,
+              "7_14472": true,
+              "8_15644": true,
+              "9_11302": true
+            },
+            "32edc97a81673ba746080a5206cd74a02b90e1d183fe70f9207c35de5cd39034": {
+              "0_10342": true,
+              "10_6333": true,
+              "11_6738": true,
+              "12_9284": true,
+              "13_15589": true,
+              "14_14417": true,
+              "15_3317": false,
+              "16_8182": false,
+              "17_6817": true,
+              "18_5316": false,
+              "19_6397": true,
+              "1_5020": false,
+              "20_5981": false,
+              "21_5478": true,
+              "22_15175": true,
+              "23_6672": true,
+              "24_10684": true,
+              "25_3277": false,
+              "26_5659": true,
+              "27_10729": true,
+              "28_5772": true,
+              "29_5112": true,
+              "2_8964": false,
+              "30_8632": true,
+              "31_6505": true,
+              "3_6312": false,
+              "4_4770": true,
+              "5_15289": true,
+              "6_11713": true,
+              "7_14472": true,
+              "8_15644": true,
+              "9_11302": true
+            },
+            "42aef5e70fcdd4790be3ee86303676e2fbd8a9a55e47e0f842864594a0babc51": {
+              "0_10342": false,
+              "10_6333": true,
+              "11_6738": true,
+              "12_9284": true,
+              "13_15589": true,
+              "14_14417": true,
+              "15_3317": true,
+              "16_8182": false,
+              "17_6817": true,
+              "18_5316": true,
+              "19_6397": true,
+              "1_5020": true,
+              "20_5981": false,
+              "21_5478": true,
+              "22_15175": true,
+              "23_6672": true,
+              "24_10684": false,
+              "25_3277": true,
+              "26_5659": true,
+              "27_10729": true,
+              "28_5772": true,
+              "29_5112": false,
+              "2_8964": false,
+              "30_8632": true,
+              "31_6505": true,
+              "3_6312": true,
+              "4_4770": true,
+              "5_15289": true,
+              "6_11713": true,
+              "7_14472": false,
+              "8_15644": true,
+              "9_11302": true
+            }
+          }
+        }
+      },
+      "analyzed_counts": {
+        "black_box": {
+          "benign": 32699842,
+          "malware": 2440554
+        },
+        "feature_intersections": {
+          "benign": 3606908,
+          "malware": 847763
+        },
+        "feature_maliciousness": {
+          "benign": 3606908,
+          "malware": 847763
+        },
+        "genetic_analysis": {
+          "benign": 7427092,
+          "malware": 2290827
+        }
+      },
+      "overall_score": 10,
+      "overall_scores": {
+        "black_box": 10,
+        "feature_intersections": 6,
+        "feature_maliciousness": 6,
+        "genetic_analysis": 3
+      }
+    },
+    "ml_filepath": {
+      "analyses": {
+        "neighbor_maliciousness": {
+          "most_similar": [],
+          "most_similar_benign": [],
+          "most_similar_malware": []
+        }
+      },
+      "analyzed_counts": {
+        "neighbor_maliciousness": {
+          "benign": -1,
+          "malware": -1
+        }
+      },
+      "overall_score": -1,
+      "overall_scores": {
+        "neighbor_maliciousness": -1
+      }
+    },
+    "ml_inputs": {
+      "filepath": null
+    },
+    "object_type": "file",
+    "reputation": {
+      "first_seen": "",
+      "last_seen": "",
+      "prevalence": "",
+      "score": 30,
+      "score_string": "Unknown reputation"
+    },
+    "schema_version": "1.2.4398047052352",
+    "score": 60,
+    "submission": "2026-02-19T15:52:24Z",
+    "target": {
+      "file_name": "sample.docx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "object_id": "a2d27fd7cc70584c3cdcbae54e814b881c2b152c947c5cfe30648041f6705857",
+      "sha1": "cf7a3e6036a234c5099a3cb1a532a2852d76b94c",
+      "sha256": "a2d27fd7cc70584c3cdcbae54e814b881c2b152c947c5cfe30648041f6705857"
+    }
+  },
+  "requestId": "16844c32-79ad-4753-9cd4-70d313903953"
+}

@@ -1,0 +1,41 @@
+{
+  "jobId": "41078d05677abd363f643244b66a0da0",
+  "jobStatus": "SUCCESS",
+  "report": {
+    "analysis_subject": {
+      "mime_type": "text/x-php",
+      "sha1": "7160e5723a88e5f916e6f5fba93e6166fe62506e",
+      "sha256": "7323a23e4e98289a19e1e0e861e914eed37bddf4e407d732487958d2dc7e24a8"
+    },
+    "analysis_type": "static",
+    "archive_analysis": {},
+    "container_analysis": {},
+    "detection": {
+      "permalink": "https://www.virustotal.com/gui/file/7323a23e4e98289a19e1e0e861e914eed37bddf4e407d732487958d2dc7e24a8/detection/f-7323a23e4e98289a19e1e0e861e914eed37bddf4e407d732487958d2dc7e24a8-1769534262",
+      "positives": 0,
+      "sophos": "",
+      "sophos_ml": "",
+      "total": 62
+    },
+    "linked_with_dynamic_analysis": false,
+    "object_type": "file",
+    "reputation": {
+      "first_seen": "2025-10-03T05:35:05",
+      "last_seen": "2025-10-14T09:51:09",
+      "prevalence": "Low",
+      "score": 52,
+      "score_string": "Unknown reputation"
+    },
+    "schema_version": "1.2.16794176",
+    "score": 50,
+    "submission": "2026-02-19T15:52:18Z",
+    "target": {
+      "file_name": "sample.exe",
+      "mime_type": "text/x-php",
+      "object_id": "7323a23e4e98289a19e1e0e861e914eed37bddf4e407d732487958d2dc7e24a8",
+      "sha1": "7160e5723a88e5f916e6f5fba93e6166fe62506e",
+      "sha256": "7323a23e4e98289a19e1e0e861e914eed37bddf4e407d732487958d2dc7e24a8"
+    }
+  },
+  "requestId": "cf4147e2-35c4-44c8-bf92-5d693348a24b"
+}

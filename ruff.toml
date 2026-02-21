@@ -1,0 +1,24 @@
+line-length = 100
+target-version = "py310"
+
+[lint]
+select = [
+  "E",   # pycodestyle errors
+  "F",   # pyflakes
+  "W",   # pycodestyle warnings
+  "I",   # isort (import sorting)
+  "B",   # bugbear (common footguns)
+  "UP",  # pyupgrade
+]
+
+exclude = [
+    '.venv'
+]
+
+ignore = [
+  "E501", # line length (we manage by formatter or keep enforced if you prefer)
+]
+
+[format]
+quote-style = "double"
+indent-style = "space"

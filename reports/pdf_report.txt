@@ -1,0 +1,462 @@
+{
+  "jobId": "ca437c34839fb0d111129e3bc557b40e",
+  "jobStatus": "SUCCESS",
+  "report": {
+    "analysis_subject": {
+      "mime_type": "application/pdf",
+      "sha1": "a0db1bdde9b446745083441336838ba8731baf60",
+      "sha256": "14b8cd1c9e778f4fe2e521652234cd6065c6d55e4b8fcf8cddb42eeff38a29a0"
+    },
+    "analysis_summary": [
+      {
+        "description": "Document contains a standard Cross-Reference Table implementation",
+        "name": "edr_contains_standard_xref_table",
+        "severity": 1
+      },
+      {
+        "description": "Document file size is small",
+        "name": "edr_info_file_size_small",
+        "severity": 1
+      },
+      {
+        "description": "Document has a small number of pages",
+        "name": "edr_info_page_count_small",
+        "severity": 1
+      }
+    ],
+    "analysis_type": "static",
+    "archive_analysis": {},
+    "container_analysis": {},
+    "detection": {
+      "permalink": "",
+      "positives": 0,
+      "sophos": "",
+      "sophos_ml": "",
+      "total": 0
+    },
+    "document_analysis": {
+      "meta_data": {
+        "bytes": 13133,
+        "content_type": "PDF",
+        "language": "en",
+        "num_pages": 1,
+        "title": "sample",
+        "version": 1.4
+      }
+    },
+    "feature_analysis": {
+      "ioc_details": {
+        "edr_info_file_size_small": [
+          {
+            "ioc": 13133,
+            "type": "int"
+          }
+        ],
+        "edr_info_page_count_small": [
+          {
+            "ioc": 1,
+            "type": "int"
+          }
+        ]
+      }
+    },
+    "linked_with_dynamic_analysis": false,
+    "ml_aggregate_results": {
+      "overall_score": 12
+    },
+    "ml_file": {
+      "analyses": {
+        "black_box": {
+          "benign": {
+            "raw": 0.012927055358886719,
+            "score": 12
+          },
+          "model_name": "dsml_model_pdf",
+          "model_version": "20250501"
+        },
+        "feature_intersections": [
+          {
+            "benign": 4089430,
+            "benign_fraction": 0.4089430508282606,
+            "category": "severity=1",
+            "description": "Feature Observed: Document has a small number of pages",
+            "indicator": "Feature Observed: Document has a small number of pages --> severity=1",
+            "malware": 5418961,
+            "malware_fraction": 0.5418961527351907,
+            "probability": 0.5699135571023276,
+            "scale_factor": 10000000
+          },
+          {
+            "benign": 3035391,
+            "benign_fraction": 0.30353911116604537,
+            "category": "severity=1",
+            "description": "Feature NOT Observed: Document contains links to external domains",
+            "indicator": "Feature NOT Observed: Document contains links to external domains --> severity=1",
+            "malware": 15007,
+            "malware_fraction": 0.0015007708964717404,
+            "probability": 0.004919916983721366,
+            "scale_factor": 10000000
+          },
+          {
+            "benign": 3035266,
+            "benign_fraction": 0.30352661518707647,
+            "category": "severity=2",
+            "description": "Feature NOT Observed: Document contains suspicious javascript",
+            "indicator": "Feature NOT Observed: Document contains suspicious javascript --> severity=2",
+            "malware": 5192,
+            "malware_fraction": 0.0005192427481379911,
+            "probability": 0.0017077777400560097,
+            "scale_factor": 10000000
+          },
+          {
+            "benign": 3026622,
+            "benign_fraction": 0.30266225047013884,
+            "category": "severity=2",
+            "description": "Feature NOT Observed: Document contains javascript",
+            "indicator": "Feature NOT Observed: Document contains javascript --> severity=2",
+            "malware": 3445,
+            "malware_fraction": 0.0003445840662210221,
+            "probability": 0.001137215491354447,
+            "scale_factor": 10000000
+          }
+        ],
+        "feature_maliciousness": {
+          "Document file size is small --> severity=1": {
+            "benign": 7120119,
+            "benign_fraction": 0.7120119817558322,
+            "category": "severity=1",
+            "description": "Document file size is small",
+            "indicator": "Document file size is small --> severity=1",
+            "malware": 9899084,
+            "malware_fraction": 0.9899084471664678,
+            "probability": 0.581642026468478,
+            "scale_factor": 10000000
+          },
+          "Document has a small number of pages --> severity=1": {
+            "benign": 4086919,
+            "benign_fraction": 0.40869198927301453,
+            "category": "severity=1",
+            "description": "Document has a small number of pages",
+            "indicator": "Document has a small number of pages --> severity=1",
+            "malware": 5416129,
+            "malware_fraction": 0.5416129670799382,
+            "probability": 0.569935959461394,
+            "scale_factor": 10000000
+          }
+        },
+        "genetic_analysis": {
+          "neighbor_info": {
+            "4c1418fc641900701dae07f4cf8e8144c38c63b4b1e7d6c518ba78162d7d70b3": {
+              "filepath": "4c1418fc641900701dae07f4cf8e8144c38c63b4b1e7d6c518ba78162d7d70b3",
+              "is_malware": false,
+              "match_percentage": 0.25,
+              "score": 39.2
+            },
+            "a2dc2ec40748b251b8236110aaf952e6ada60520b67fb0797998e22e94c46610": {
+              "filepath": "a2dc2ec40748b251b8236110aaf952e6ada60520b67fb0797998e22e94c46610",
+              "is_malware": false,
+              "match_percentage": 0.25,
+              "score": 39.2
+            },
+            "ad9d5633c114a5bdb8f4d4fb6e0a446f95ed17ab98e42d9023b26479b97b0ddf": {
+              "filepath": "ad9d5633c114a5bdb8f4d4fb6e0a446f95ed17ab98e42d9023b26479b97b0ddf",
+              "is_malware": false,
+              "match_percentage": 0.25,
+              "score": 39.2
+            },
+            "b54e1686a0dbfc4a88fe9efe03c145b83b26e359d72258858f08b0d38b2502d5": {
+              "filepath": "b54e1686a0dbfc4a88fe9efe03c145b83b26e359d72258858f08b0d38b2502d5",
+              "is_malware": false,
+              "match_percentage": 0.3125,
+              "score": 49
+            },
+            "bdf6db33faf698e62160e06f374f4a5c18874123efe5871a3f0f094689e39788": {
+              "filepath": "bdf6db33faf698e62160e06f374f4a5c18874123efe5871a3f0f094689e39788",
+              "is_malware": false,
+              "match_percentage": 0.28125,
+              "score": 44.1
+            },
+            "dfd50c14a9935b44498c36abae892c76949529f104ae5afb7d92e7c31530f6f2": {
+              "filepath": "dfd50c14a9935b44498c36abae892c76949529f104ae5afb7d92e7c31530f6f2",
+              "is_malware": false,
+              "match_percentage": 0.28125,
+              "score": 44.1
+            }
+          },
+          "neighbor_matrix": {
+            "4c1418fc641900701dae07f4cf8e8144c38c63b4b1e7d6c518ba78162d7d70b3": {
+              "0_5333": false,
+              "10_3381": false,
+              "11_2989": false,
+              "12_3151": false,
+              "13_4550": true,
+              "14_2796": false,
+              "15_4202": false,
+              "16_3265": true,
+              "17_1777": false,
+              "18_2786": true,
+              "19_4637": false,
+              "1_4793": false,
+              "20_3180": false,
+              "21_4306": false,
+              "22_6883": false,
+              "23_4722": false,
+              "24_4891": false,
+              "25_4716": false,
+              "26_5140": false,
+              "27_2820": false,
+              "28_3072": true,
+              "29_3805": false,
+              "2_1783": false,
+              "30_3137": false,
+              "31_5316": true,
+              "3_3853": true,
+              "4_2189": false,
+              "5_5133": true,
+              "6_4714": false,
+              "7_4372": true,
+              "8_4596": false,
+              "9_3869": false
+            },
+            "a2dc2ec40748b251b8236110aaf952e6ada60520b67fb0797998e22e94c46610": {
+              "0_5333": false,
+              "10_3381": false,
+              "11_2989": false,
+              "12_3151": false,
+              "13_4550": true,
+              "14_2796": false,
+              "15_4202": false,
+              "16_3265": true,
+              "17_1777": false,
+              "18_2786": false,
+              "19_4637": false,
+              "1_4793": false,
+              "20_3180": false,
+              "21_4306": false,
+              "22_6883": false,
+              "23_4722": false,
+              "24_4891": false,
+              "25_4716": false,
+              "26_5140": false,
+              "27_2820": false,
+              "28_3072": true,
+              "29_3805": false,
+              "2_1783": false,
+              "30_3137": false,
+              "31_5316": true,
+              "3_3853": false,
+              "4_2189": false,
+              "5_5133": true,
+              "6_4714": true,
+              "7_4372": true,
+              "8_4596": false,
+              "9_3869": true
+            },
+            "ad9d5633c114a5bdb8f4d4fb6e0a446f95ed17ab98e42d9023b26479b97b0ddf": {
+              "0_5333": false,
+              "10_3381": false,
+              "11_2989": false,
+              "12_3151": false,
+              "13_4550": true,
+              "14_2796": false,
+              "15_4202": true,
+              "16_3265": true,
+              "17_1777": false,
+              "18_2786": false,
+              "19_4637": false,
+              "1_4793": false,
+              "20_3180": false,
+              "21_4306": false,
+              "22_6883": false,
+              "23_4722": false,
+              "24_4891": false,
+              "25_4716": false,
+              "26_5140": true,
+              "27_2820": false,
+              "28_3072": false,
+              "29_3805": false,
+              "2_1783": false,
+              "30_3137": false,
+              "31_5316": true,
+              "3_3853": true,
+              "4_2189": false,
+              "5_5133": true,
+              "6_4714": false,
+              "7_4372": true,
+              "8_4596": false,
+              "9_3869": false
+            },
+            "b54e1686a0dbfc4a88fe9efe03c145b83b26e359d72258858f08b0d38b2502d5": {
+              "0_5333": false,
+              "10_3381": false,
+              "11_2989": false,
+              "12_3151": false,
+              "13_4550": false,
+              "14_2796": false,
+              "15_4202": true,
+              "16_3265": true,
+              "17_1777": false,
+              "18_2786": true,
+              "19_4637": false,
+              "1_4793": false,
+              "20_3180": false,
+              "21_4306": false,
+              "22_6883": false,
+              "23_4722": true,
+              "24_4891": false,
+              "25_4716": true,
+              "26_5140": true,
+              "27_2820": false,
+              "28_3072": true,
+              "29_3805": false,
+              "2_1783": false,
+              "30_3137": false,
+              "31_5316": false,
+              "3_3853": true,
+              "4_2189": false,
+              "5_5133": true,
+              "6_4714": false,
+              "7_4372": true,
+              "8_4596": false,
+              "9_3869": false
+            },
+            "bdf6db33faf698e62160e06f374f4a5c18874123efe5871a3f0f094689e39788": {
+              "0_5333": false,
+              "10_3381": false,
+              "11_2989": false,
+              "12_3151": false,
+              "13_4550": true,
+              "14_2796": false,
+              "15_4202": true,
+              "16_3265": true,
+              "17_1777": false,
+              "18_2786": false,
+              "19_4637": false,
+              "1_4793": false,
+              "20_3180": false,
+              "21_4306": false,
+              "22_6883": false,
+              "23_4722": false,
+              "24_4891": false,
+              "25_4716": false,
+              "26_5140": true,
+              "27_2820": false,
+              "28_3072": true,
+              "29_3805": false,
+              "2_1783": false,
+              "30_3137": false,
+              "31_5316": true,
+              "3_3853": true,
+              "4_2189": false,
+              "5_5133": true,
+              "6_4714": false,
+              "7_4372": true,
+              "8_4596": false,
+              "9_3869": false
+            },
+            "dfd50c14a9935b44498c36abae892c76949529f104ae5afb7d92e7c31530f6f2": {
+              "0_5333": false,
+              "10_3381": false,
+              "11_2989": false,
+              "12_3151": false,
+              "13_4550": true,
+              "14_2796": false,
+              "15_4202": true,
+              "16_3265": true,
+              "17_1777": false,
+              "18_2786": true,
+              "19_4637": false,
+              "1_4793": false,
+              "20_3180": false,
+              "21_4306": false,
+              "22_6883": false,
+              "23_4722": false,
+              "24_4891": false,
+              "25_4716": false,
+              "26_5140": true,
+              "27_2820": false,
+              "28_3072": true,
+              "29_3805": false,
+              "2_1783": false,
+              "30_3137": false,
+              "31_5316": false,
+              "3_3853": false,
+              "4_2189": false,
+              "5_5133": true,
+              "6_4714": false,
+              "7_4372": true,
+              "8_4596": false,
+              "9_3869": true
+            }
+          }
+        }
+      },
+      "analyzed_counts": {
+        "black_box": {
+          "benign": 24567004,
+          "malware": 19863130
+        },
+        "feature_intersections": {
+          "benign": 2798922,
+          "malware": 6340055
+        },
+        "feature_maliciousness": {
+          "benign": 2798922,
+          "malware": 6340055
+        },
+        "genetic_analysis": {
+          "benign": 3908143,
+          "malware": 3992241
+        }
+      },
+      "overall_score": 12,
+      "overall_scores": {
+        "black_box": 12,
+        "feature_intersections": 4,
+        "feature_maliciousness": 4,
+        "genetic_analysis": 12
+      }
+    },
+    "ml_filepath": {
+      "analyses": {
+        "neighbor_maliciousness": {
+          "most_similar": [],
+          "most_similar_benign": [],
+          "most_similar_malware": []
+        }
+      },
+      "analyzed_counts": {
+        "neighbor_maliciousness": {
+          "benign": -1,
+          "malware": -1
+        }
+      },
+      "overall_score": -1,
+      "overall_scores": {
+        "neighbor_maliciousness": -1
+      }
+    },
+    "ml_inputs": {
+      "filepath": null
+    },
+    "object_type": "file",
+    "reputation": {
+      "first_seen": "",
+      "last_seen": "",
+      "prevalence": "",
+      "score": 30,
+      "score_string": "Unknown reputation"
+    },
+    "schema_version": "1.2.4398080082496",
+    "score": 60,
+    "submission": "2026-02-19T15:52:36Z",
+    "target": {
+      "file_name": "sample.pdf",
+      "mime_type": "application/pdf",
+      "object_id": "14b8cd1c9e778f4fe2e521652234cd6065c6d55e4b8fcf8cddb42eeff38a29a0",
+      "sha1": "a0db1bdde9b446745083441336838ba8731baf60",
+      "sha256": "14b8cd1c9e778f4fe2e521652234cd6065c6d55e4b8fcf8cddb42eeff38a29a0"
+    }
+  },
+  "requestId": "922db15d-66da-4a68-a928-72909533bc4e"
+}
