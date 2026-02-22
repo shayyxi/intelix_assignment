@@ -45,7 +45,7 @@ This implementation satisfies the assignment requirements as follows:
 NOTE: I wrote and ran the project on MacOS. I am sure that it would work on Windows by using compatible commands but I am avoiding writing them here because I can't test it on Windows.
 
 ### Step 1 - Open a terminal in the project folder
-Navigate to the repository root (the folder that contains `requirements.txt`):
+Clone the repo in your local machine and navigate to the repository root (the folder that contains `requirements.txt`):
 
 ```
 cd /path/to/intelix_assignment
