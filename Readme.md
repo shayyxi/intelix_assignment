@@ -35,7 +35,7 @@ This implementation satisfies the assignment requirements as follows:
 
 - Python 3.10 or newer
 - SophosLabs Intelix Client ID and Client Secret
-- Three non-confidential sample files: (Available in sample_files)
+- Three non-confidential sample files: (Available in `sample_files` directory)
   - one `.exe`
   - one `.doc` or `.docx`
   - one `.pdf`
